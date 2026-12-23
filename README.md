@@ -8,15 +8,15 @@
 <h1 align="center">Luminifex</h1>
 
 <p align="center">
-  <b>See your game with no delay. Keep what just happened. Go live.</b><br>
-  A light, open source capture app for Windows, for people who play, record and stream.
+  <b>See your game with no delay. Keep what just happened.</b><br>
+  A light, open source capture app for Windows, for people who play and record. Streaming is in development.
 </p>
 
 <p align="center">
   <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0A121A?style=flat-square">
   <img alt="Written in Rust" src="https://img.shields.io/badge/Rust-stable-0A121A?style=flat-square">
   <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-00E5A8?style=flat-square">
-  <img alt="Version 0.1.0, in development" src="https://img.shields.io/badge/version-0.1.0%20in%20development-00583F?style=flat-square">
+  <img alt="Version 0.1.1, in development" src="https://img.shields.io/badge/version-0.1.1%20in%20development-00583F?style=flat-square">
 </p>
 
 <p align="center">
@@ -25,9 +25,21 @@
 
 ---
 
+## What works today
+
+| Part | State |
+|---|---|
+| **Viewer** | Works |
+| **Creator** (takes and clips) | Works |
+| **Studio** and streaming | In development |
+
+You can open the Studio and try it, but expect errors and changes. Do not rely on it for a real stream yet.
+
+---
+
 ## Why Luminifex
 
-Streaming tools are powerful but heavy. Simple viewers fall short. Luminifex opens and works, and grows with you: from watching your console on a monitor to going live every night.
+Streaming tools are heavy when all you want is to watch your console on a monitor and record it. Luminifex opens and works.
 
 - **Low latency.** About 1–2 ms of processing inside the app at 1080p60, as measured on the author's PC. Your capture card adds its own delay.
 - **Any source.** A capture card, a screen or a single application window.
@@ -44,7 +56,7 @@ Streaming tools are powerful but heavy. Simple viewers fall short. Luminifex ope
 |---|---|---|
 | **Viewer** | Playing | Nothing runs in the background |
 | **Creator** | Playing while recording | Takes and clips, one file per thing |
-| **Studio** | Producing and streaming | The composed picture |
+| **Studio** (in development) | Producing and streaming | The composed picture |
 | **Settings** | Setting the app up | — |
 
 `Tab` opens the Studio and goes back to the mode you were playing in. Whatever is being streamed, recorded or saved goes on when you change mode.
@@ -107,10 +119,12 @@ A signal that drops for a while does not empty the replay. A picture of another 
 
 ### Studio
 
+> **In development.** The Studio and streaming are not finished. What follows is what you can try today.
+
 Scenes with free layers (capture card, camera, screen, window), smooth or cut transitions, scene hotkeys and streaming.
 
 <p align="center">
-  <img src="assets/screenshots/studio.png" alt="The Studio with scenes, layers, transitions and Go live" width="100%">
+  <img src="assets/screenshots/studio.png" alt="The Studio with scenes, layers, transitions and the Go live button" width="100%">
 </p>
 
 Recording in the Studio makes one MP4 with the composed picture and three audio tracks: the mix, the game and the microphone.

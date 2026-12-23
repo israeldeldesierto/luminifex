@@ -3,7 +3,7 @@ resolver = "2"
 members = ["crates/luminifex-domain", "crates/luminifex-stream", "crates/luminifex-platform", "crates/luminifex-ui", "crates/luminifex-core", "apps/luminifex"]
 
 [workspace.package]
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "MIT"
 
