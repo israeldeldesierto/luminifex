@@ -5,7 +5,7 @@
   "description": "Mira tu capturadora sin retraso, graba, guarda clips y transmite",
   "descriptions": { "en": "Watch your capture card with no delay, record, save clips and go live" },
   "version": "0.1.0",
-  "repository": "israelazt/luminifex",
+  "repository": "israeldeldesierto/luminifex",
   "license": "MIT",
   "targets": {
     "windows-x86_64": {

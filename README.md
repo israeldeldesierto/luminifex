@@ -89,7 +89,7 @@ A take goes on while the picture is gone. The Creator never records the sound of
 
 The game is recorded at 60 frames a second at most. A 120 Hz source is still shown at 120.
 
-**Cleaning your voice.** With [Dictifex](https://github.com/israelazt/dictifex) 0.2.0 or later installed (`fexarium install dictifex`), set **Microphone** to **Dictifex** at the bottom of the Creator. After a take or a clip is saved, `audio-mic-limpio.wav` appears beside `audio-mic.wav`, which is never changed, and `toma.json` lists both. Stay quiet for a second when you start: that is how the noise is learned. How strong the cleaning is can be set in **Settings › Cleaning with Dictifex**. `clip.mp4` and `juego.mp4` do not carry the cleaned voice. Closing Luminifex stops a cleaning that is running; run it, or clean an older take, with `dictifex process "<folder>"` (that way `toma.json` is not changed).
+**Cleaning your voice.** With [Dictifex](https://github.com/israeldeldesierto/dictifex) 0.2.0 or later installed (`fexarium install dictifex`), set **Microphone** to **Dictifex** at the bottom of the Creator. After a take or a clip is saved, `audio-mic-limpio.wav` appears beside `audio-mic.wav`, which is never changed, and `toma.json` lists both. Stay quiet for a second when you start: that is how the noise is learned. How strong the cleaning is can be set in **Settings › Cleaning with Dictifex**. `clip.mp4` and `juego.mp4` do not carry the cleaned voice. Closing Luminifex stops a cleaning that is running; run it, or clean an older take, with `dictifex process "<folder>"` (that way `toma.json` is not changed).
 
 **Hunting with the replay.** For a rare moment that may take hours, such as a shiny:
 
@@ -145,10 +145,10 @@ Image quality, video mode, theme (auto, dark, light), language (English, Spanish
 
 ## Install
 
-Luminifex is installed with [Fexarium](https://github.com/israelazt/fexarium), the family's installer: no administrator, checked downloads, and updates you can take back.
+Luminifex is installed with [Fexarium](https://github.com/israeldeldesierto/fexarium), the family's installer: no administrator, checked downloads, and updates you can take back.
 
 ```powershell
-irm https://raw.githubusercontent.com/israelazt/fexarium/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/israeldeldesierto/fexarium/main/install.ps1 | iex
 fexarium install luminifex
 ```
 
@@ -157,7 +157,7 @@ fexarium install luminifex
 You need Windows 10 version 2004 or later (x64), a recent stable Rust toolchain and, to record or stream, a GPU with an H.264 encoder.
 
 ```powershell
-git clone https://github.com/israelazt/luminifex.git
+git clone https://github.com/israeldeldesierto/luminifex.git
 cd luminifex
 cargo build --release -p luminifex   # target\release\luminifex.exe, one file
 ```
@@ -245,7 +245,7 @@ Read [`ARCHITECTURE.md`](ARCHITECTURE.md) before adding a feature.
   </picture>
 </p>
 
-Luminifex is part of **Fexarium**, a family of Windows apps that share one visual style through [Fexarium Kit](https://github.com/israelazt/fexarium-kit).
+Luminifex is part of **Fexarium**, a family of Windows apps that share one visual style through [Fexarium Kit](https://github.com/israeldeldesierto/fexarium-kit).
 
 ## License
 

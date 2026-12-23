@@ -14,7 +14,7 @@ serde_json = "1"
 winit = "0.30"
 wasapi = "0.27"
 # Fexarium Kit, by release tag until it is on crates.io.
-fx-ui = { git = "https://github.com/israelazt/fexarium-kit", tag = "v0.1.0" }
+fx-ui = { git = "https://github.com/israeldeldesierto/fexarium-kit", tag = "v0.1.0" }
 
 [profile.release]
 opt-level = 3
