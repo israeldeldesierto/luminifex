@@ -270,6 +270,7 @@ strings! {
     FsRecordAll => "Record all", "Grabar todo";
     FsMonitorNote => "Only you see it: it's not in the game video", "Solo la ves tú: no sale en el vídeo del juego";
     StudioFooterRecord => "Record", "Grabar";
+    StudioUnfinished => "Studio in development: expect errors. Do not rely on it for a real stream yet.", "Estudio en desarrollo: puede fallar. No lo uses todavía para un directo de verdad.";
     StudioFooterGoLive => "Go live", "Emitir";
     StudioFooterNotLive => "Not live", "Sin emitir";
     StudioFooterEnd => "Live. Press to end", "En directo. Pulsa para terminar";

@@ -19,6 +19,7 @@ pub mod footer;
 mod inputs;
 mod interact;
 mod layers_card;
+pub mod notice;
 mod recording;
 mod route;
 mod scene_layers;

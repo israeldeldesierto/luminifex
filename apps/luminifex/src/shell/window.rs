@@ -233,6 +233,7 @@ impl Shell {
                         ui.set_opacity(fade);
                         let room = ui.logical_size();
                         studio_footer.frame(ui, &model, &pointer, room);
+                        luminifex_ui::studio::notice::draw(ui, &model, room);
                         ui.set_opacity(1.0);
                     }
                     // What floats over the video anchors to the video's room.
