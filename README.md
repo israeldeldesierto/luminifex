@@ -16,7 +16,7 @@
   <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0A121A?style=flat-square">
   <img alt="Written in Rust" src="https://img.shields.io/badge/Rust-stable-0A121A?style=flat-square">
   <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-00E5A8?style=flat-square">
-  <img alt="Version 0.1.1, in development" src="https://img.shields.io/badge/version-0.1.1%20in%20development-00583F?style=flat-square">
+  <img alt="Version 0.1.2, in development" src="https://img.shields.io/badge/version-0.1.2%20in%20development-00583F?style=flat-square">
 </p>
 
 <p align="center">

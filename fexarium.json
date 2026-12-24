@@ -4,7 +4,7 @@
   "name": "Luminifex",
   "description": "Mira tu capturadora sin retraso, graba y guarda clips",
   "descriptions": { "en": "Watch your capture card with no delay, record and save clips" },
-  "version": "0.1.1",
+  "version": "0.1.2",
   "repository": "israeldeldesierto/luminifex",
   "license": "MIT",
   "targets": {
